@@ -1,3 +1,3 @@
 ### Language
-[English](#)  
-[Chinese](#)
+[English](https://github.com/db1995/coco/wiki)  
+[Chinese](https://github.com/db1995/coco/wiki)
