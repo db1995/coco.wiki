@@ -1,1 +1,1 @@
-Welcome to the coco wiki!
+Coco is a framework that can quickly build an online web customer service system.
