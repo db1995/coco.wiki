@@ -1,6 +1,6 @@
 Coco is a framework that can quickly build an online web customer service system.
 
-### Build
+## Build
 * JDK 8
 * Spring Boot
 * WebSocket
