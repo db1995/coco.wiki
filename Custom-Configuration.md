@@ -6,3 +6,4 @@ The configuration includes the following sections:
 * **`auto-reply-after-work`**: auto-reply for all service off work, default is `Sorry, we are all off, you can leave your questions and we will respond to you.`.
 * **`unified-service-name`**: unified customer service name, default is `Great Company`.
 * **`always-display-unified-service-name`**: true means always display unified service name, false means display the specific name of service, default is `true`.
+* **`service-down`**：auto-reply when customer service is offline，default is `Sorry, the service network is abnormal and disconnected`.
